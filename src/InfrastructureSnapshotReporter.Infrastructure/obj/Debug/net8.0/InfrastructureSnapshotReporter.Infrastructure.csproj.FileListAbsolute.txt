@@ -1,0 +1,17 @@
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/bin/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.deps.json
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/bin/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/bin/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.pdb
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/bin/Debug/net8.0/InfrastructureSnapshotReporter.Application.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/bin/Debug/net8.0/InfrastructureSnapshotReporter.Domain.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/bin/Debug/net8.0/InfrastructureSnapshotReporter.Application.pdb
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/bin/Debug/net8.0/InfrastructureSnapshotReporter.Domain.pdb
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.csproj.AssemblyReference.cache
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.AssemblyInfoInputs.cache
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.AssemblyInfo.cs
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.csproj.CoreCompileInputs.cache
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/Infrastr.DAD63390.Up2Date
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/refint/InfrastructureSnapshotReporter.Infrastructure.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/InfrastructureSnapshotReporter.Infrastructure.pdb
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Infrastructure/obj/Debug/net8.0/ref/InfrastructureSnapshotReporter.Infrastructure.dll

@@ -1,0 +1,15 @@
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/bin/Debug/net8.0/InfrastructureSnapshotReporter.Application.deps.json
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/bin/Debug/net8.0/InfrastructureSnapshotReporter.Application.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/bin/Debug/net8.0/InfrastructureSnapshotReporter.Application.pdb
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/bin/Debug/net8.0/InfrastructureSnapshotReporter.Domain.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/bin/Debug/net8.0/InfrastructureSnapshotReporter.Domain.pdb
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/InfrastructureSnapshotReporter.Application.csproj.AssemblyReference.cache
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/InfrastructureSnapshotReporter.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/InfrastructureSnapshotReporter.Application.AssemblyInfoInputs.cache
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/InfrastructureSnapshotReporter.Application.AssemblyInfo.cs
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/InfrastructureSnapshotReporter.Application.csproj.CoreCompileInputs.cache
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/Infrastr.54030836.Up2Date
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/InfrastructureSnapshotReporter.Application.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/refint/InfrastructureSnapshotReporter.Application.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/InfrastructureSnapshotReporter.Application.pdb
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Application/obj/Debug/net8.0/ref/InfrastructureSnapshotReporter.Application.dll

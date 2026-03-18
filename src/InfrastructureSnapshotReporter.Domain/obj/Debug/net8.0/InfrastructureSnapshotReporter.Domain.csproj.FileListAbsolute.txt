@@ -1,0 +1,11 @@
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/bin/Debug/net8.0/InfrastructureSnapshotReporter.Domain.deps.json
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/bin/Debug/net8.0/InfrastructureSnapshotReporter.Domain.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/bin/Debug/net8.0/InfrastructureSnapshotReporter.Domain.pdb
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/obj/Debug/net8.0/InfrastructureSnapshotReporter.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/obj/Debug/net8.0/InfrastructureSnapshotReporter.Domain.AssemblyInfoInputs.cache
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/obj/Debug/net8.0/InfrastructureSnapshotReporter.Domain.AssemblyInfo.cs
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/obj/Debug/net8.0/InfrastructureSnapshotReporter.Domain.csproj.CoreCompileInputs.cache
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/obj/Debug/net8.0/InfrastructureSnapshotReporter.Domain.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/obj/Debug/net8.0/refint/InfrastructureSnapshotReporter.Domain.dll
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/obj/Debug/net8.0/InfrastructureSnapshotReporter.Domain.pdb
+/home/nicolas/Documents/infrastructure-snapshot-reporter/src/InfrastructureSnapshotReporter.Domain/obj/Debug/net8.0/ref/InfrastructureSnapshotReporter.Domain.dll
